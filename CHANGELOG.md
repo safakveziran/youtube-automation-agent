@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Updated sqlite3, sharp, node-cron and googleapis and removed the unused `@google-cloud/local-auth` dependency to resolve all open npm security advisories; Node.js 20.17 or newer is now required
 - Bundled the DarkzSEO-compatible content audit so the preflight no longer depends on the unpublished 1.4 Python package; external 1.4+ checkouts remain opt-in through `DARKZSEO_PATH`
 - Fixed regenerated narration timing, CTA metadata and template-placeholder speech leaks, configured visual-style propagation, and null manual strategy contexts
 - Added explicit reschedule, publish-now, and delete-schedule controls while keeping generated content when a schedule is removed
